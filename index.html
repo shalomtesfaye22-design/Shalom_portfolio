@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">Shalom Tesfaye</div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#works">My Works</a>
+        <a href="#contact">Contact Me</a>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <h1>Hi, I'm Shalom 👋</h1>
+        <p>Welcome to my page!</p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <h4>Who is Shalom 🤔</h4>
+        <p>
+          My full name is Shalom Tesfaye Tesema. I was born in 2001 EC in
+          Metehara, Ethiopia. Now I am a grade 11 student in
+          <i title="Etege Menen Girls' Boarding Secondary School">EMGBSS.</i> I
+          am interested in coding 💻. That's why you found taking a Web
+          Development class in CTE.<br /><br />
+          When I am not coding or learning in class, you will find me sketching
+          🎨, watching YouTube, getting lost in a good book 📖 or just singing
+          for fun 🎶.<br /><br />
+          My favourite subjects are English and Biology, because I enjoy them or
+          just because I am good at them<i>(may be both).</i>
+          I am also learning Italian, which will help me when I become a pilot
+          one day ✈️.
+        </p>
+      </div>
+
+      <!-- AESTHETIC PHOTO -->
+      <div class="about-img">
+        <img src="girl.webp" alt="About me" />
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works">
+      <h2>My Works</h2>
+
+      <div class="work-grid">
+        <a href="https://www.calculator.net" target="_blank" class="card">
+          <h3>Project 1: Calculator</h3>
+          <img src="calculator.webp" alt="Calculator project" />
+          <p>
+            A website that will help you calculate any mathematical expressions
+          </p>
+        </a>
+
+        <a href="https://earth.google.com" target="_blank" class="card">
+          <h3>Project 2: World Map</h3>
+          <img src="globe.webp" alt="World map project" />
+          <p>
+            A website that allows you to explore all the countries in the world
+          </p>
+        </a>
+
+        <a href="https://www.jigsawexplorer.com" target="_blank" class="card">
+          <h3>Project 3: Jigsaw Puzzle</h3>
+          <img src="puzzle.webp" alt="Puzzle project" />
+          <p>A fun game for puzzle lovers</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <h2>Contact Me</h2>
+      <h4>Let's connect and share ideas!</h4>
+      <br /><br />
+
+      <div class="icons">
+        <a href="https://github.com/shalomtesfaye22-design" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://instagram.com/shalom_7457" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="mailto:shalomtesfaye22@gmail.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </section>
+
+    <footer>© 2026 Shalom Tesfaye</footer>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("nav-active");
+      }
+    </script>
+  </body>
+</html>
